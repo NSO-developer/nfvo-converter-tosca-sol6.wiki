@@ -50,7 +50,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
     If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. <ac:link ac:anchor="troubleshooting-diagnostics"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>for more information.
 
-## <ac:structured-macro ac:macro-id="64f40e31-b606-4c79-b69f-ba5762a28a95" ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">install-run-source</ac:parameter></ac:structured-macro> Installing and Running from Source
+## Installing and Running from Source
 
 You can install and run SolCon from the source code if you are unable to install and run from the compiled binary, or if you wish to make changes on your own.
 
@@ -76,7 +76,7 @@ You can install and run SolCon from the source code if you are unable to install
     *   -F is the format
     *   o is the flag for JSON formatIf the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. <ac:link ac:anchor="troubleshooting-diagnostics"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>for more information.
 
-## <ac:structured-macro ac:macro-id="ce686c94-603e-4cca-9db2-cce10de562a8" ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">troubleshooting-diagnostics</ac:parameter></ac:structured-macro> Troubleshooting and Diagnostics
+## Troubleshooting and Diagnostics
 
 Run the SolCon converter program with the log-level set to debug.
 
@@ -86,7 +86,7 @@ This helps to capture more log information than running the program in the info 
 information stored in the logs/ folder to troubleshoot and diagnose any problems that you may encounter  
 with the tool
 
-## <ac:structured-macro ac:macro-id="3af493f6-e1e2-4fe5-a032-812df552aee4" ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">automating-pythonpath</ac:parameter></ac:structured-macro> Automating PYTHONPATH
+## Automating PYTHONPATH
 
 Create a bash script as follows to set the PYTHONPATH and run the program simultaneously.
 
@@ -94,7 +94,7 @@ Create a bash script as follows to set the PYTHONPATH and run the program simult
 
 This will set the PYTHONPATH and run the program at the same time.
 
-## <ac:structured-macro ac:macro-id="6f1e4489-fa52-4f86-a42d-cbeb0ffa4d94" ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">sources</ac:parameter></ac:structured-macro> Sources
+## Sources
 
 [Here](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse) is the link to the source code for the converter.  
 If you are installing from the source code, this is where you need to download it. You are free to make  
