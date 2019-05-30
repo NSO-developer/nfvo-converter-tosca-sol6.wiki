@@ -37,8 +37,8 @@ chmod +x solcon-OSX-0.6
 ```sh
     ./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
 ```
-    The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
-    If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
+The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
+If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
 
 5.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
@@ -49,8 +49,8 @@ ncs_load -lm -F o altiostar_vCU.json
     *   -F is the format
     *   o is the flag for JSON format
 
-    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
-    See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
+See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
 
 ## Installing and Running from Source
 
@@ -67,8 +67,8 @@ sh tools/setup-script.sh
 PYTHONPATH=python/nfvo_solcon_tosca
 ```
 
-    Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. 
-    See [Automating PYTHONPATH](#automating-pythonpath) for more information.
+Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. 
+See [Automating PYTHONPATH](#automating-pythonpath) for more information.
     
 5.  Run the SolCon program
 ```sh
@@ -83,8 +83,8 @@ ncs_load -lm -F o altiostar_vCU.json
     *   -F is the format
     *   o is the flag for JSON format
 
-    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
-    See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+ If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
+See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
     
 ## Troubleshooting and Diagnostics
 
