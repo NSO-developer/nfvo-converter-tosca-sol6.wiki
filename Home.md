@@ -37,8 +37,9 @@ chmod +x solcon-OSX-0.6
 ```sh
     ./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
 ```
-The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
-If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
+
+    The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
+    If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
 
 5.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
