@@ -16,83 +16,142 @@ The following sections provide detailed descriptions. This documentation uses so
 ## Installing Compiled Binary
 
 1.  Download the most recent version of SolCon for your supported operating system from [sources](#sources).  
-    If you are not running OSX, Ubuntu, or CentOS see <ac:link ac:anchor="ins"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>.
+    If you are not running OSX, Ubuntu, or CentOS see [Installing and Running from Source](#installing-and-running-from-source).
 
 2.  Make sure you are able to run the executable file to confirm installation.
-
-    <ac:structured-macro ac:macro-id="f969ef26-0243-47d0-bc58-b7da144e3e50" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
+```sh
+    chmod +x solcon-OSX-0.6
+```
 3.  Ensure the input and configuration files are present on your machine.  
-    Input files are TOSCA specified YAML files, such as [altiostar_vCU.yaml](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/examples/esc/altiostar_vCU.yaml)
+    Input files are TOSCA specified YAML files, such as [altiostar_vCU.yaml](examples/esc/altiostar_vCU.yaml)
 
     *   Configuration files are in TOML format
-        *   TOSCA configuration for ESC VNFDs: [config-esc.toml](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/config/config-esc.toml)
-        *   SOL6 output configuration: [config-sol6.toml](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/config/config-sol6.toml)
+        *   TOSCA configuration for ESC VNFDs: [config-esc.toml](config/config-esc.toml)
+        *   SOL6 output configuration: [config-sol6.toml](config/config-sol6.toml)
 
-    Note: config-esc.toml determines how the YAML VNFD is read, and config-sol6.toml specifies how the JSON SOL6 VNFD is output.
+    Note: `config-esc.toml` determines how the YAML VNFD is read, and `config-sol6.toml` specifies how the JSON SOL6 VNFD is output.
 
     These are default files and do not need to be modified.
 
 4.  Run the compiled program from the terminal:
-
-    <ac:structured-macro ac:macro-id="f6a13862-2917-4976-9806-e957d57b4a38" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
-
-    The argument -o output_altiostar.json determines the location and name of the JSON file.  
-    If the program fails to run, download and run the package from the source code. <ac:link ac:anchor="install-run-source"><ac:link-body>See the section called  
-    Installing and Running from Source</ac:link-body></ac:link>  for more information.
+```sh
+    ./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+```
+    The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
+    If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
 
 5.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
-
-    <ac:structured-macro ac:macro-id="2906e1b5-b326-46d9-9eb3-74c65799771d" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
+```sh
+    ncs_load -lm -F o altiostar_vCU.json
+```
     *   -lm stands for load merge
     *   -F is the format
     *   o is the flag for JSON format
 
-    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. <ac:link ac:anchor="troubleshooting-diagnostics"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>for more information.
+    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
+    See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
 
 ## Installing and Running from Source
 
 You can install and run SolCon from the source code if you are unable to install and run from the compiled binary, or if you wish to make changes on your own.
 
-1.  Download the source code from the repository <ac:link ac:anchor="sources"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>.
+1.  Download the source code from the repository. See [Source](#sources).
 2.  Download and install Python3 based on your OS.  
-    3 Once python3 is installed, run the following command to install the PyYAML and toml packages
+3. Once python3 is installed, run the following command to install the PyYAML and toml packages
+```sh
+    sh tools/setup-script.sh
+```
+4.  Run the following command to set up the PYTHONPATH variable
+```sh
+    PYTHONPATH=python/nfvo_solcon_tosca
+```
 
-    <ac:structured-macro ac:macro-id="350302ca-9ab7-4224-9306-996a6a3224d6" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
-3.  Run the following command to set up the PYTHONPATH variable
-
-    <ac:structured-macro ac:macro-id="fd94f365-e1eb-43f6-8f5c-aa7e3c715910" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
-
-    Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. <ac:link ac:anchor="automating-pythonpath"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>for more information.
-
-4.  Run the SolCon program
-
-    <ac:structured-macro ac:macro-id="07282bbe-3e0a-4e33-8138-f39ea2aab939" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
-5.  Load merge the JSON file into NCS.  
+    Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. 
+    See [Automating PYTHONPATH](#automating-pythonpath) for more information.
+    
+5.  Run the SolCon program
+```sh
+    python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+```
+6.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
-
-    <ac:structured-macro ac:macro-id="f097594d-3ed9-43f9-98bf-37156c864212" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
+```sh
+    ncs_load -lm -F o altiostar_vCU.json
+```
     *   -lm stands for load merge
     *   -F is the format
-    *   o is the flag for JSON formatIf the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. <ac:link ac:anchor="troubleshooting-diagnostics"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>for more information.
+    *   o is the flag for JSON format
 
+    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
+    See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+    
 ## Troubleshooting and Diagnostics
 
+### `WARNING`s and `ERROR`s
+SolCon makes liberal use of WARNING log messages, for example:
+```
+NFO - Starting Cisco TOSCA -> SOL6 converter.
+WARNING - parameters not found in topology_template;node_templates;vnf;interfaces;Vnflcm;insta
+WARNING - type not found in topology_template;node_templates;vBBU1_vol;properties;virtual_bloc
+```
+
+These kinds of warnings are semi-expected, and they do not preclude the converter from generating an
+output file. Specifically they occur when a field is expected in the TOSCA file, but is not found. Unless it
+is an extremly important field, the program just prints the warning message and continues converting what
+it can.
+
+The converter will output an ERROR message when something critical has gone wrong. An output file will
+not be generated when an error occurs.
+
+
+### Log-level `DEBUG`
 Run the SolCon converter program with the log-level set to debug.
 
-<ac:structured-macro ac:macro-id="89c7e39b-adb5-4806-9182-e9c07f06f3fb" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
+```sh
+    ./solcon-OSX-0.6 (...) --log-level DEBUG
+```
 
 This helps to capture more log information than running the program in the info mode. Use the log  
 information stored in the logs/ folder to troubleshoot and diagnose any problems that you may encounter  
 with the tool
 
+### Ensure types match
+Ensure the types in `config-esc.toml` match the types in the TOSCA VNFD.  
+For example, given the following definitions in a TOSCA file:
+```yaml
+c1:
+  type: cisco.nodes.nfv.Vdu.Compute
+  vnfd1-deployment-control-function-1-cf-boot:
+  type: cisco.nodes.nfv.Vdu.VirtualBlockStorage
+c1_nic0:
+  type: cisco.nodes.nfv.VduCp
+```
+
+The config-esc.toml configuration file must look like this:
+```toml
+[provider_identifiers.cisco]
+  vdu = ["type", "cisco.nodes.nfv.Vdu.Compute"]
+  int_cpd = ["type", "cisco.nodes.nfv.VduCp"]
+  int_cpd_mgmt = ["type", "cisco.nodes.nfv.VduCp"]
+  virtual_storage = ["type", "cisco.nodes.nfv.Vdu.VirtualBlockStorage"]
+```
+There are more type definitions in the default files. If any of the types are not set correctly in the
+configuration, they will not be found by the converter and thus will be skipped.
+
+## Limitations
+* Any data not present in the TOSCA file will not be able to be generated for the SOL6 model.
+* Internal connection points and external connection points must have unique names.
+
 ## Automating PYTHONPATH
-
 Create a bash script as follows to set the PYTHONPATH and run the program simultaneously.
-
-<ac:structured-macro ac:macro-id="e2b3a846-cefa-4f69-9d99-15ca8fd32aa1" ac:name="code" ac:schema-version="1"><ac:plain-text-body></ac:plain-text-body></ac:structured-macro>
-
-This will set the PYTHONPATH and run the program at the same time.
+```sh
+    #!/usr/bin/env bash
+    export PYTHONPATH=python/nfvo_solcon_tosca
+    python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json
+    -c config-esc.toml -s config-sol6.toml
+```
+This sets the PYTHONPATH and runs the program at the same time.
 
 ## Sources
 
