@@ -60,32 +60,32 @@ You can install and run SolCon from the source code if you are unable to install
 1.  Download the source code from the repository. See [Source](#sources).
 2.  Download and install Python3 based on your OS.  
 3. Once python3 is installed, run the following command to install the PyYAML and toml packages
-```sh
-sh tools/setup-script.sh
-```
-4.  Run the following command to set up the PYTHONPATH variable
-```sh
-PYTHONPATH=python/nfvo_solcon_tosca
-```
+   ```sh
+   sh tools/setup-script.sh
+   ```
+4. Run the following command to set up the PYTHONPATH variable
+   ```sh
+   PYTHONPATH=python/nfvo_solcon_tosca
+   ```
 
 Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. 
 See [Automating PYTHONPATH](#automating-pythonpath) for more information.
     
 5.  Run the SolCon program
-```sh
-python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
-```
-6.  Load merge the JSON file into NCS.  
-    Instead of entering NCS, run the following terminal command
-```sh
-ncs_load -lm -F o altiostar_vCU.json
-```
-    *   -lm stands for load merge
-    *   -F is the format
-    *   o is the flag for JSON format
+   ```sh
+   python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+   ```
+6. Load merge the JSON file into NCS.  
+   Instead of entering NCS, run the following terminal command
+   ```sh
+   ncs_load -lm -F o altiostar_vCU.json
+   ```
+   *   -lm stands for load merge
+   *   -F is the format
+   *   o is the flag for JSON format
 
- If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
-See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+   If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
+   See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
     
 ## Troubleshooting and Diagnostics
 
