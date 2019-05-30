@@ -1,5 +1,3 @@
-<ac:structured-macro ac:macro-id="3ad91fb7-5777-45ce-81e3-203699c61f49" ac:name="toc" ac:schema-version="1"></ac:structured-macro>
-
 ## Introduction
 
 This document outlines how to use the SolCon tool to convert TOSCA YAML SOL001 files to JSON files to be able to load merge into NCS in Rel3 with the SOL6 VNFD model.
@@ -17,7 +15,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
 ## Installing Compiled Binary
 
-1.  Download the most recent version of SolCon for your supported operating system from  <ac:link ac:anchor="sources"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>.  
+1.  Download the most recent version of SolCon for your supported operating system from [sources](#sources).  
     If you are not running OSX, Ubuntu, or CentOS see <ac:link ac:anchor="ins"><ac:plain-text-link-body></ac:plain-text-link-body></ac:link>.
 
 2.  Make sure you are able to run the executable file to confirm installation.
