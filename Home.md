@@ -20,7 +20,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
 2.  Make sure you are able to run the executable file to confirm installation.
 ```sh
-    chmod +x solcon-OSX-0.6
+chmod +x solcon-OSX-0.6
 ```
 3.  Ensure the input and configuration files are present on your machine.  
     Input files are TOSCA specified YAML files, such as [altiostar_vCU.yaml](examples/esc/altiostar_vCU.yaml)
@@ -35,7 +35,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
 4.  Run the compiled program from the terminal:
 ```sh
-    ./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
 ```
     The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
     If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
@@ -43,7 +43,7 @@ The following sections provide detailed descriptions. This documentation uses so
 5.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
 ```sh
-    ncs_load -lm -F o altiostar_vCU.json
+ncs_load -lm -F o altiostar_vCU.json
 ```
     *   -lm stands for load merge
     *   -F is the format
@@ -60,11 +60,11 @@ You can install and run SolCon from the source code if you are unable to install
 2.  Download and install Python3 based on your OS.  
 3. Once python3 is installed, run the following command to install the PyYAML and toml packages
 ```sh
-    sh tools/setup-script.sh
+sh tools/setup-script.sh
 ```
 4.  Run the following command to set up the PYTHONPATH variable
 ```sh
-    PYTHONPATH=python/nfvo_solcon_tosca
+PYTHONPATH=python/nfvo_solcon_tosca
 ```
 
     Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. 
@@ -72,12 +72,12 @@ You can install and run SolCon from the source code if you are unable to install
     
 5.  Run the SolCon program
 ```sh
-    python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
 ```
 6.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
 ```sh
-    ncs_load -lm -F o altiostar_vCU.json
+ncs_load -lm -F o altiostar_vCU.json
 ```
     *   -lm stands for load merge
     *   -F is the format
@@ -109,7 +109,7 @@ not be generated when an error occurs.
 Run the SolCon converter program with the log-level set to debug.
 
 ```sh
-    ./solcon-OSX-0.6 (...) --log-level DEBUG
+./solcon-OSX-0.6 (...) --log-level DEBUG
 ```
 
 This helps to capture more log information than running the program in the info mode. Use the log  
@@ -146,10 +146,10 @@ configuration, they will not be found by the converter and thus will be skipped.
 ## Automating PYTHONPATH
 Create a bash script as follows to set the PYTHONPATH and run the program simultaneously.
 ```sh
-    #!/usr/bin/env bash
-    export PYTHONPATH=python/nfvo_solcon_tosca
-    python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json
-    -c config-esc.toml -s config-sol6.toml
+#!/usr/bin/env bash
+export PYTHONPATH=python/nfvo_solcon_tosca
+python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json
+-c config-esc.toml -s config-sol6.toml
 ```
 This sets the PYTHONPATH and runs the program at the same time.
 
