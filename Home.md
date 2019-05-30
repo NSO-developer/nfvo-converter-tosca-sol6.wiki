@@ -19,9 +19,9 @@ The following sections provide detailed descriptions. This documentation uses so
     If you are not running OSX, Ubuntu, or CentOS see [Installing and Running from Source](#installing-and-running-from-source).
 
 2.  Make sure you are able to run the executable file to confirm installation.
-```sh
-chmod +x solcon-OSX-0.6
-```
+    ```sh
+    chmod +x solcon-OSX-0.6
+    ```
 3.  Ensure the input and configuration files are present on your machine.  
     Input files are TOSCA specified YAML files, such as [altiostar_vCU.yaml](examples/esc/altiostar_vCU.yaml)
 
@@ -42,15 +42,16 @@ chmod +x solcon-OSX-0.6
 
 5.  Load merge the JSON file into NCS.  
     Instead of entering NCS, run the following terminal command
-```sh
-ncs_load -lm -F o altiostar_vCU.json
-```
+    ```sh
+    ncs_load -lm -F o altiostar_vCU.json
+    ```
     *   -lm stands for load merge
     *   -F is the format
     *   o is the flag for JSON format
 
-If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
-See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load 
+    program will display an error. 
+    See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
 
 ## Installing and Running from Source
 
