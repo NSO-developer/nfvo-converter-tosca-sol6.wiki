@@ -4,7 +4,7 @@ This document outlines how to use the SolCon tool to convert TOSCA YAML SOL001 f
 
 Downloads: [https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/builds](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/builds)
 
-## Installation the SolCon Converter
+## Installing the SolCon Converter
 
 You can install the converter in any of the following ways:
 
@@ -123,7 +123,7 @@ For example, given the following definitions in a TOSCA file:
 ```yaml
 c1:
   type: cisco.nodes.nfv.Vdu.Compute
-  vnfd1-deployment-control-function-1-cf-boot:
+vnfd1-deployment-control-function-1-cf-boot:
   type: cisco.nodes.nfv.Vdu.VirtualBlockStorage
 c1_nic0:
   type: cisco.nodes.nfv.VduCp
