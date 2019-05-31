@@ -164,10 +164,3 @@ If you are installing from the source code, this is where you need to download i
 modifications to the source code (check the license for specifics.)
 
 ## Verification
-
-**0.5 VNFD Diffs**   
-Note: Clicking 'Advanced -> trim whitespace' makes the diff much more compact and readable.
-
-*   altiostar_vCU: [https://www.diffchecker.com/FTi3HNFC](https://www.diffchecker.com/FTi3HNFC)
-*   altiostar_vDU: [https://www.diffchecker.com/LIOya9a3](https://www.diffchecker.com/LIOya9a3)
-*   VEPC-SI: [https://www.diffchecker.com/TxNiv6KD](https://www.diffchecker.com/TxNiv6KD)
