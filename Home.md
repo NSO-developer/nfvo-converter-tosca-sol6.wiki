@@ -1,8 +1,11 @@
 ## Introduction
 
-This document outlines how to use the SolCon tool to convert TOSCA YAML SOL001 files to JSON files to be able to load merge into NCS in Rel3 with the SOL6 VNFD model.
+This document outlines how to use the SolCon tool to convert TOSCA YAML SOL001 files to JSON
+SOL006 files to be able to load merge into NCS in Rel3 with the SOL6 VNFD model.
 
-Downloads: [https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/builds](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse/builds)
+It is important to note that the expectation for this tool is that it will do 80-90% of the work, and the last
+10% be manually completed, as there are some things the converter cannot handle. See the [Limitations](#limitations)
+section for more detail
 
 ## Installing the SolCon Converter
 
@@ -15,7 +18,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
 ## Installing Compiled Binary
 
-1.  Download the most recent version of SolCon for your supported operating system from [sources](#sources).  
+1.  Download the most recent version of SolCon for your supported operating system from [here](https://github.com/NSO-developer/nfvo-converter-tosca-sol6/releases).  
     If you are not running OSX, Ubuntu, or CentOS see [Installing and Running from Source](#installing-and-running-from-source).
 
 2.  Make sure you are able to run the executable file to confirm installation.
@@ -156,7 +159,7 @@ This sets the PYTHONPATH and runs the program at the same time.
 
 ## Sources
 
-[Here](https://stash.tail-f.com/users/aasteele/repos/nfvo-converter-tosca-sol6/browse) is the link to the source code for the converter.  
+[Here](https://github.com/NSO-developer/nfvo-converter-tosca-sol6) is the link to the source code for the converter.  
 If you are installing from the source code, this is where you need to download it. You are free to make  
 modifications to the source code (check the license for specifics.)
 
