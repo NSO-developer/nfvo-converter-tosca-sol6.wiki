@@ -92,7 +92,7 @@ There are two options for downloading and installing the source code, the automa
    *   o is the flag for JSON format
 
    If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load program will display an error. 
-   See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+   See [Troubleshooting and Diagnostics](#troubleshooting-and-diagnostics) for more information.
     
 ## Troubleshooting and Diagnostics
 
