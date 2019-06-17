@@ -54,7 +54,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
     If the file to be load merged is not properly formatted, or is missing some required fields, the ncs_load 
     program will display an error. 
-    See (Troubleshooting and Diagnostics)[#troubleshooting-and-diagnostics] for more information.
+    See [Troubleshooting and Diagnostics](#troubleshooting-and-diagnostics) for more information.
 
 ## Installing and Running from Source
 
@@ -65,20 +65,12 @@ You can install and run SolCon from the source code if you are unable to install
 3. Once python3 is installed, run the following command to install the PyYAML and toml packages
    ```sh
    sh tools/setup-script.sh
-   ```
-4. Run the following command to set up the PYTHONPATH variable
-   ```sh
-   PYTHONPATH=python/nfvo_solcon_tosca
-   ```
-
-Running the command without a bash script requires that with every unique terminal instance, you must run the command from inside the repository directory. However, you can automate this command to set up the variable and run the program simultaneously. 
-See [Automating PYTHONPATH](#automating-pythonpath) for more information.
-    
-5.  Run the SolCon program
+   ```    
+4.  Run the SolCon program
    ```sh
    python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
    ```
-6. Load merge the JSON file into NCS.  
+5. Load merge the JSON file into NCS.  
    Instead of entering NCS, run the following terminal command
    ```sh
    ncs_load -lm -F o altiostar_vCU.json
@@ -146,16 +138,6 @@ configuration, they will not be found by the converter and thus will be skipped.
 ## Limitations
 * Any data not present in the TOSCA file will not be able to be generated for the SOL6 model.
 * Internal connection points and external connection points must have unique names.
-
-## Automating PYTHONPATH
-Create a bash script as follows to set the PYTHONPATH and run the program simultaneously.
-```sh
-#!/usr/bin/env bash
-export PYTHONPATH=python/nfvo_solcon_tosca
-python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json
--c config-esc.toml -s config-sol6.toml
-```
-This sets the PYTHONPATH and runs the program at the same time.
 
 ## Sources
 
