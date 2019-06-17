@@ -60,17 +60,29 @@ The following sections provide detailed descriptions. This documentation uses so
 
 You can install and run SolCon from the source code if you are unable to install and run from the compiled binary, or if you wish to make changes on your own.
 
+There are two options for downloading and installing the source code, the automated one is recommended.
+
+### Automated Installation
+1. Download [download-repo.sh](https://raw.githubusercontent.com/NSO-developer/nfvo-converter-tosca-sol6/master/tools/download-repo.sh)                            
+2. To download, extract, and setup the required packages, run
+   ```sh
+   sh download-repo.sh
+   ```
+
+### Manual Installation 
 1.  Download the source code from the repository. See [Source](#sources).
 2.  Download and install Python3 based on your OS.  
 3. Once python3 is installed, run the following command to install the PyYAML and toml packages
    ```sh
    sh tools/setup-script.sh
-   ```    
-4.  Run the SolCon program
+   ```
+
+### Running from Source
+1.  Run the SolCon program
    ```sh
    python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
    ```
-5. Load merge the JSON file into NCS.  
+2. Load merge the JSON file into NCS.  
    Instead of entering NCS, run the following terminal command
    ```sh
    ncs_load -lm -F o altiostar_vCU.json
