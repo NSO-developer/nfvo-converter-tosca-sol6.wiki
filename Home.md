@@ -5,7 +5,7 @@ SOL006 files to be able to load merge into NCS in Rel3 with the SOL6 VNFD model.
 
 It is important to note that the expectation for this tool is that it will do 80-90% of the work, and the last
 10% be manually completed, as there are some things the converter cannot handle. See the [Limitations](#limitations)
-section for more detail
+section for more details.
 
 ## Installing the SolCon Converter
 
@@ -38,7 +38,7 @@ The following sections provide detailed descriptions. This documentation uses so
 
 4.  Run the compiled program from the terminal:
     ```sh
-    ./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+    ./solcon-OSX-0.6 -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml
     ```
     The argument `-o output_altiostar.json` determines the location and name of the JSON file.  
     If the program fails to run, download and run the package from the source code. See [Installing and Running from Source](#installing-and-running-from-source) for more information.
@@ -80,7 +80,7 @@ There are two options for downloading and installing the source code, the automa
 ### Running from Source
 1.  Run the SolCon program
    ```sh
-   python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml -s config-sol6.toml
+   python3 solcon.py -f altiostar_vCU.yaml -o output_altiostar.json -c config-esc.toml
    ```
 2. Load merge the JSON file into NCS.  
    Instead of entering NCS, run the following terminal command
