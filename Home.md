@@ -29,8 +29,7 @@ The following sections provide detailed descriptions. This documentation uses so
     Input files are TOSCA specified YAML files, such as [altiostar_vCU.yaml](examples/esc/altiostar_vCU.yaml)
 
     *   Configuration files are in TOML format
-        *   TOSCA configuration for ESC VNFDs: [config-esc.toml](config/config-esc.toml)
-        *   SOL6 output configuration: [config-sol6.toml](config/config-sol6.toml)
+        *   TOSCA configuration for ESC VNFDs: [config-esc.toml](https://github.com/NSO-developer/nfvo-converter-tosca-sol6/blob/master/config/config-esc.toml)
 
     Note: `config-esc.toml` determines how the YAML VNFD is read, and `config-sol6.toml` specifies how the JSON SOL6 VNFD is output.
 
