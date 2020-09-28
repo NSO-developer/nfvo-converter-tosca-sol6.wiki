@@ -1,1 +1,0 @@
-# SOL6 to SOL1
