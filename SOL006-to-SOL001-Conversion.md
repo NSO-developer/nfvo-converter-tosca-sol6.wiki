@@ -33,7 +33,6 @@ Execution for conversion of SOL006 to SOL001 is the same as for SOL001 to SOL006
 | VDU     | Virtual storage requirement   | Not started   |          |
 | Substitution Mapping     | Node types   | Done   |          |
 | Substitution Mapping     | Linking connection points   | In progress   |          |
-
 | Connection points     | Node type   | Done   |          |
 | Connection points     | Layer protocols   | Done   |          |
 | Connection points     | Virtual binding   | Done   |          |
