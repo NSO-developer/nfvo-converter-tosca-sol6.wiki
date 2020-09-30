@@ -4,50 +4,50 @@
 Execution for conversion of SOL006 to SOL001 is the same as for SOL001 to SOL006, except for if the input file is a .YAML extension, it attempts to run the conversion from SOL006 to SOL001.
 
 ## Progress
-| Section | Subsection | Status | Comments |
-| ---     | ---        | ---    | ---      |
-| VNF     | Provider   | Done   |          |
-| VNF     | Product name   | Done   |          |
-| VNF     | Description version   | Done   |          |
-| VNF     | Product info name   | Done   |          |
-| VNF     | Description   | Done   |          |
-| VNF     | VNFM info   | Done   |          |
-| VNF     | Autoscale/heal enabled   | Done   |          |
-| VNF     | LCM operations configuration   | Not started   |          |
-| VNF     | Flavour   | Not started   |          |
-| VNF     | Heal   | Not started   |          |
-| VNF     | Interfaces   | Not started   |          |
-| VNF     | Artifacts   | Not started   |          |
-| VDU     | Name   | Done   |          |
-| VDU     | Node type   | Done   |          |
-| VDU     | Description   | Done   |          |
-| VDU     | Boot order   | Done   |          |
-| VDU     | Max/min # of instances   | Done   |          |
-| VDU     | additional_vnfc_configurable_properties   | Not started   |          |
-| VDU     | Initial/scaling delta   | Not started   |          |
-| VDU     | VDU profile   | Not started   |          |
-| VDU     | KPI data   | Not started   |          |
-| VDU     | Admin rules   | Not started   |          |
-| VDU     | Vendor section   | Not started   |          |
-| VDU     | Virtual compute capability   | Not started   |          |
-| VDU     | Virtual storage requirement   | Not started   |          |
-| Substitution Mapping     | Node types   | Done   |          |
-| Substitution Mapping     | Linking connection points   | In progress   |          |
-| Connection points     | Node type   | Done   |          |
-| Connection points     | Layer protocols   | Done   |          |
-| Connection points     | Virtual binding   | Done   |          |
-| Connection points     | Virtual links   | In progress   |          |
-| Connection points     | Trunk mode   | Not started   |          |
-| Connection points     | Order   | Not started   |          |
-| Connection points     | Management   | Not started   |          |
-| Groups     | Placement  | Not started   |          |
-| Groups     | Security  | Not started   |          |
-| Groups     | Affinity/Antiaffinity rules  | Not started   |          |
-| Levels     | Instantiation  | Not started   |          |
-| Levels     | Scaling  | Not started   |          |
-| Virtual links     | Layer protocol  | Not started   |          |
-| Virtual links     | Bitrate  | Not started   |          |
-| Type inheritance definitions     | VDU | Not started   |          |
-| Type inheritance definitions     | Connection points | Not started   |          |
-| Type inheritance definitions     | VNF | Not started   |          |
+| Section | Subsection | Status | Priority | Difficulty | Automateability | Comments |
+| ---     | ---        | ---    | ---      | ---        | ---             | ---      |
+| VNF     | Provider   | Done   |          |            |                 |          |
+| VNF     | Product name   | Done   |          |  |  |  |
+| VNF     | Description version   | Done   |          |  |  |  |
+| VNF     | Product info name   | Done   |          |  |  |  |
+| VNF     | Description   | Done   |          |  |  |  |
+| VNF     | VNFM info   | Done   |          |  |  |  |
+| VNF     | Autoscale/heal enabled   | Done   |          |  |  |  |
+| VNF     | LCM operations configuration   | Not started   |          |  |  |  |
+| VNF     | Flavour   | Not started   |          |  |  |  |
+| VNF     | Heal   | Not started   |          |  |  |  |
+| VNF     | Interfaces   | Not started   |          |  |  |  |
+| VNF     | Artifacts   | Not started   |          |  |  |  |
+| VDU     | Name   | Done   |          |  |  |  |
+| VDU     | Node type   | Done   |          |  |  |  |
+| VDU     | Description   | Done   |          |  |  |  |
+| VDU     | Boot order   | Done   |          |  |  |  |
+| VDU     | Max/min # of instances   | Done   |          |  |  |  |
+| VDU     | additional_vnfc_configurable_properties   | Not started   |          |  |  |  |
+| VDU     | Initial/scaling delta   | Not started   |          |  |  |  |
+| VDU     | VDU profile   | Not started   |          |  |  |  |
+| VDU     | KPI data   | Not started   |          |  |  |  |
+| VDU     | Admin rules   | Not started   |          |  |  |  |
+| VDU     | Vendor section   | Not started   |          |  |  |  |
+| VDU     | Virtual compute capability   | Not started   |          |  |  |  |
+| VDU     | Virtual storage requirement   | Not started   |          |  |  |  |
+| Substitution Mapping     | Node types   | Done   |          |  |  |  |
+| Substitution Mapping     | Linking connection points   | In progress   |          |  |  |  |
+| Connection points     | Node type   | Done   |          |  |  |  |
+| Connection points     | Layer protocols   | Done   |          |  |  |  |
+| Connection points     | Virtual binding   | Done   |          |  |  |  |
+| Connection points     | Virtual links   | In progress   |          |  |  |  |
+| Connection points     | Trunk mode   | Not started   |          |  |  |  |
+| Connection points     | Order   | Not started   |          |  |  |  |
+| Connection points     | Management   | Not started   |          |  |  |  |
+| Groups     | Placement  | Not started   |          |  |  |  |
+| Groups     | Security  | Not started   |          |  |  |  |
+| Groups     | Affinity/Antiaffinity rules  | Not started   |          |  |  |  |
+| Levels     | Instantiation  | Not started   |          |  |  |  |
+| Levels     | Scaling  | Not started   |          |  |  |  |
+| Virtual links     | Layer protocol  | Not started   |          |  |  |  |
+| Virtual links     | Bitrate  | Not started   |          |  |  |  |
+| Type inheritance definitions     | VDU | Not started   |          |  |  |  |
+| Type inheritance definitions     | Connection points | Not started   |          |  |  |  |
+| Type inheritance definitions     | VNF | Not started   |          |  |  |  |
 
