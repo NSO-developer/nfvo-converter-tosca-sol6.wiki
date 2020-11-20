@@ -23,12 +23,12 @@ Execution for conversion of SOL006 to SOL001 is the same as for SOL001 to SOL006
 | VDU     | Max/min # of instances   | Done   |          |  |  |  |
 | VDU     | additional_vnfc_configurable_properties   | Not started   |          |  |  |  |
 | VDU     | Initial/scaling delta   | Not started   |          |  |  |  |
-| VDU     | VDU profile   | Not started   |          |  |  |  |
-| VDU     | KPI data   | Not started   |          |  |  |  |
-| VDU     | Admin rules   | Not started   |          |  |  |  |
-| VDU     | Vendor section   | Not started   |          |  |  |  |
-| VDU     | Virtual compute capability   | Not started   |          |  |  |  |
-| VDU     | Virtual storage requirement   | Not started   |          |  |  |  |
+| VDU     | VDU profile   | Done   |          |  |  |  |
+| VDU     | KPI data   | Not started   |          |  |  | Not implemented in SOL6 converter |
+| VDU     | Admin rules   | Not started   |          |  |  | Not implemented in SOL6 converter |
+| VDU     | Vendor section   | Done |          |  |  |  |
+| VDU     | Virtual compute capability   | Done   |          |  |  |  |
+| VDU     | Virtual storage requirement   | Done   |          |  |  |  |
 | Substitution Mapping     | Node types   | Done   |          |  |  |  |
 | Substitution Mapping     | Linking connection points   | Done   |          |  |  |  |
 | Connection points     | Node type   | Done   |          |  |  |  |
@@ -45,7 +45,7 @@ Execution for conversion of SOL006 to SOL001 is the same as for SOL001 to SOL006
 | Levels     | Scaling  | Not started   |          |  |  |  |
 | Virtual links     | Layer protocol  | Not started   |          |  |  |  |
 | Virtual links     | Bitrate  | Not started   |          |  |  |  |
-| Type inheritance definitions     | VDU | Not started   |          |  |  |  |
-| Type inheritance definitions     | Connection points | Not started   |          |  |  |  |
-| Type inheritance definitions     | VNF | Not started   |          |  |  |  |
+| Type inheritance definitions     | VDU | Not started   |          |  |  | Not needed, just copy ESC type definitions |
+| Type inheritance definitions     | Connection points | Not started   |          |  |  | Not needed, just copy ESC type definitions |
+| Type inheritance definitions     | VNF | Not started   |          |  |  | Not needed, just copy ESC type definitions |
 
