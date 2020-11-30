@@ -11,17 +11,16 @@ Execution for conversion of SOL006 to SOL001 is the same as for SOL001 to SOL006
 | VNF     | Description   | Done   |          |  |  |  |
 | VNF     | VNFM info   | Done   |          |  |  |  |
 | VNF     | Autoscale/heal enabled   | Done   |          |  |  |  |
-| VNF     | LCM operations configuration   | Not started   |          |  |  |  |
+| VNF     | LCM operations configuration   | Done   |          |  |  |  |
 | VNF     | Flavour   | Not started   |          |  |  |  |
-| VNF     | Heal   | Not started   |          |  |  |  |
-| VNF     | Interfaces   | Not started   |          |  |  |  |
-| VNF     | Artifacts   | Not started   |          |  |  |  |
+| VNF     | Interfaces   | Done   |          |  |  |  |
+| VNF     | Artifacts   | Not started   |          |  |  | Not implemented in SOL6 converter |
 | VDU     | Name   | Done   |          |  |  |  |
 | VDU     | Node type   | Done   |          |  |  |  |
 | VDU     | Description   | Done   |          |  |  |  |
 | VDU     | Boot order   | Done   |          |  |  |  |
 | VDU     | Max/min # of instances   | Done   |          |  |  |  |
-| VDU     | additional_vnfc_configurable_properties   | Not started   |          |  |  |  |
+| VDU     | additional_vnfc_configurable_properties   | Done   |          |  |  |  |
 | VDU     | Initial/scaling delta   | Not started   |          |  |  |  |
 | VDU     | VDU profile   | Done   |          |  |  |  |
 | VDU     | KPI data   | Not started   |          |  |  | Not implemented in SOL6 converter |
@@ -34,7 +33,7 @@ Execution for conversion of SOL006 to SOL001 is the same as for SOL001 to SOL006
 | Connection points     | Node type   | Done   |          |  |  |  |
 | Connection points     | Layer protocols   | Done   |          |  |  |  |
 | Connection points     | Virtual binding   | Done   |          |  |  |  |
-| Connection points     | Virtual links   | In progress   |          |  |  |  |
+| Connection points     | Virtual links   | Done   |          |  |  |  |
 | Connection points     | Trunk mode   | Not started   |          |  |  |  |
 | Connection points     | Order   | Not started   |          |  |  |  |
 | Connection points     | Management   | Not started   |          |  |  |  |
